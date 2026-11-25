@@ -42,3 +42,23 @@ Define clear criteria for identifying hydrogen bonds across the target scope of 
 
 ### 3.b. Hydrogen Bond Rings — Their Importance
 **Core Structural Building Blocks:** Cyclic structures—especially **tetrameric (4-membered)** and **pentameric (5-membered)** rings—are central motifs in water clusters. Many of the most stable geometries for $n=8\text{–}20$ arise from fusing or stacking tetrameric and/or pentameric rings (forming cuboids, linear cuboids, fused pentamers, or hybrid structures).
+
+
+-----
+| Parameter | Notation | Notes / Values |
+| --- | --- | --- |
+| H...O distance | $r_{O...H}$ | Around $2.0\text{ \AA}$ within a $1.7\text{–}2.45\text{ \AA}$ range for structure 7A
+
+ |
+| Oxygen–oxygen distance | $r_{O...O}$ | Around $2.8\text{ \AA}$ for structure 7A
+
+ |
+| Bridged vs. free O–H distance | $r_{O-H_b}$ vs. $r_{O-H_f}$ | Bridged O–H distances are characteristically longer than free O–H distances
+
+ |
+| OHO angle | $\angle\text{OHO}$ | Measures linearity of the hydrogen bond
+
+ |
+| HOH angle | $\angle\text{HOH}$ | Measures the water monomer angle
+
+ |
