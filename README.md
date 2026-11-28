@@ -1,5 +1,5 @@
 ## 1. Hydrogen Bonds in Water Clusters
-**Water clusters** are groups of water molecules ($(H<sub>2O)</sub>n$) held together by hydrogen bonds.
+**Water clusters** are groups of water molecules ((H<sub>2O)</sub>n) held together by hydrogen bonds.
 
 Studying these clusters is a foundational step toward understanding the molecular-scale properties of bulk liquid and solid water, whose behavior is largely governed by extended hydrogen-bonding networks and soft vibrational modes.
 
